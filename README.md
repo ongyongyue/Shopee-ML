@@ -1,0 +1,1 @@
+This is a baseline notebook I created for the kaggle problem [Shopee Product Matching](https://www.kaggle.com/competitions/shopee-product-matching), ultimately a baseline solution with room for improvement in terms of tuning.
